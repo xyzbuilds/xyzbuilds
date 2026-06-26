@@ -4,13 +4,13 @@
 
 What I build spans AI agents, developer tools, and privacy-first apps — plus a steady stream of things for personal interest and everyday productivity.
 
-🔭 Exploring how automation and AI agents reshape the digital workspace
-🧰 I build with AI tooling — across whatever stack the problem needs (Go, Python, Swift, TypeScript)
+🔭 Exploring how automation and AI agents reshape the digital workspace<br>
+🧰 I build with AI tooling — across whatever stack the problem needs (Go, Python, Swift, TypeScript)<br>
 📍 Atlanta, GA
 
 ---
 
-#### What I'm building
+#### What I've built
 
 | Project | What it is |
 |---|---|
@@ -21,12 +21,25 @@ What I build spans AI agents, developer tools, and privacy-first apps — plus a
 
 ---
 
+#### What I'm building
+
+What I'm actively building right now — most are private or pre-launch, so no links yet:
+
+- **aloud** — local, private voice dictation for macOS; on-device speech models, nothing leaves the machine (in evaluation for company-wide use).
+- **clone-a-claw** — a marketplace for AI-agent personas, with a safety scanner that strips secrets before anything ships → cloneaclaw.com.
+- **pm-toolkit** — a context-grounded PM copilot: Claude skills plus a personal "context pack" (Profile / Projects / Counterparts / Vision).
+- **personal-finance-tracker** — a self-hosted, local-AI "Mint replacement" for me and my family.
+- **AlgoTrade** — a personal algorithmic futures trading system; backtested and now paper-trading.
+
+---
+
 #### How I build
 
-- **Human-in-the-loop by default** — agents act, people approve.
-- **Safety is a feature** — fail-closed defaults, verifiable audit trails, blast-radius limits.
-- **Privacy by design** — on-device first; sensitive data shouldn't have to leave the machine.
-- **Measured, not hand-wavy** — token receipts, versioned releases, PoCs that actually run.
+- **Start from the problem** — I dig into the real user/business problem first; building is how I pressure-test the solution.
+- **Outcomes over output** — I measure what a thing changes once it ships (adoption, before/after, token receipts), not how much I produced.
+- **Human-in-the-loop by default** — agents act, people approve; the design work is the approval moment.
+- **Trust is a feature** — fail-closed defaults, privacy by design, audit trails: what makes powerful tooling adoptable.
+- **Patterns travel** — I port good ideas across domains (OpenClaw's identity files → a PM context pack → a persona marketplace).
 
 ---
 
@@ -34,4 +47,3 @@ What I build spans AI agents, developer tools, and privacy-first apps — plus a
 
 [Portfolio](https://xyzbuilds.github.io) · [LinkedIn](https://www.linkedin.com/in/xuyangzhang/) · zhangxuyang.chn@gmail.com
 
-<!-- Update the Portfolio link if you deploy to a custom domain. -->
