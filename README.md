@@ -1,11 +1,11 @@
-
-
 ### Hi, I'm Xuyang 👋
 
-**Product manager who builds.** I work on Omnissa's Freestyle Orchestrator team, and I tend to learn a problem by building a working version of the solution — so most of what's here is real software, not slideware. AI agents, developer tools, and privacy-first apps.
+**Product manager who builds — with AI.** I'm a PM on Omnissa's Freestyle Orchestrator team. The fastest way I understand a problem is to build something that solves it, so most of what's here is real, working software — not slideware. I use AI tooling to build it, and I've shipped enough projects to know the logistics and the gotchas.
 
-🔭 Currently exploring how automation and AI agents reshape the digital workspace
-🧰 Comfortable across Go · Python · Swift · TypeScript
+What I build spans AI agents, developer tools, and privacy-first apps — plus a steady stream of things for personal interest and everyday productivity.
+
+🔭 Exploring how automation and AI agents reshape the digital workspace
+🧰 I build with AI tooling — across whatever stack the problem needs (Go, Python, Swift, TypeScript)
 📍 Atlanta, GA
 
 ---
@@ -34,5 +34,4 @@
 
 [Portfolio](https://xyzbuilds.github.io) · [LinkedIn](https://www.linkedin.com/in/xuyangzhang/) · zhangxuyang.chn@gmail.com
 
-
-
+<!-- Update the Portfolio link if you deploy to a custom domain. -->
